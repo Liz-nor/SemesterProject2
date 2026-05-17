@@ -9,9 +9,9 @@ import { openBidModal } from './modals/openBidModal.js';
 import { getHighestBid } from '../utils/highestBids.js';
 import { requireLogin } from '../utils/authGuard.js';
 
-export function generateListings(listings, container) {
+export function generateListings(listings, container, showAddCard = true) {
   listings.forEach((item, index) => {
-    if (index === 3) {
+    if (index === 3 && showAddCard) {
       renderAddCard(container);
     }
     const highestBid = getHighestBid(item.bids);

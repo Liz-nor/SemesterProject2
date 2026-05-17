@@ -1,4 +1,5 @@
 import { requireLogin } from '../utils/authGuard';
+
 export function renderAddCard(container) {
   const addCard = document.createElement('div');
   addCard.className = 'col-12 mb-4';

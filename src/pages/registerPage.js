@@ -10,7 +10,7 @@ export function renderProfileForm({ mode = 'register', profile = {} } = {}) {
 
     <div class="mb-3">
       <label for="username" class="form-label">Username <span class="text-danger">*</span></label>
-      <input type="text" class="form-control" name="name" id="username" placeholder="f.eks Kari Normann" required>
+      <input type="text" class="form-control" name="name" id="username" placeholder="e.g. Kari Normann" required>
       <div class="form-text">Letters, numbers, and underscores only.</div>
     </div>
 

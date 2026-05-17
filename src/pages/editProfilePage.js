@@ -34,6 +34,8 @@ export async function editProfilePage() {
         alt: `${profile.name}'s banner picture`,
       },
     };
+    alert('Profile updated successfully!');
+    window.location.hash = `#/profile/${profileId}`;
 
     await put(`/auction/profiles/${profileId}`, updatedProfile);
   });

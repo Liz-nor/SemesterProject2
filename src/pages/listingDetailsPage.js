@@ -131,7 +131,7 @@ export async function listingDetailsPage() {
       const allListings = await fetchAllListings();
       const similar = getSimilarListings(allListings, listing).slice(0, 6);
       if (similar.length) {
-        generateListings(similar, similarContainer);
+        generateListings(similar, similarContainer, false);
       } else {
         similarContainer.innerHTML =
           '<p class="text-muted card justify-content-center">No similar listings found.</p>';
