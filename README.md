@@ -8,7 +8,7 @@
 
 This assignment focuses on building an auction site where you can register, login and make your own listings. When registering you are automatically allocated 1000 credits to start the bidding on others listings. You are also able to look at other sellers listings on their profile.
 
-![Front page NordBid](/dist/images/image.png)
+![Front page NordBid](/dist/images/screenshot.png)
 
 Please follow this link to the project: https://github.com/Liz-nor/SemesterProject2
 
