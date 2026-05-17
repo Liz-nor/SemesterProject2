@@ -24,7 +24,9 @@ export async function homePage() {
           </div>
       </div>
       <select id="sortOptions" class="btn btn-outline-secondary form-select form-select-sm m-3 w-auto">
+      <label for="newest">Newest</label>
       <option value="newest">Newest</option>
+      <label for="endingSoon">Ending Soon</label>
       <option value="endingSoon">Ending Soon</option>
     </select>
       <div id="searchBarContainer" class="flex-grow-1"></div>
