@@ -11,7 +11,7 @@ export function searchBar(allListings) {
   container.innerHTML = `
   <div class="input-group">
       <input id="searchInput" class="form-control" placeholder="What are you looking for today?" aria-label="Search" type="search">
-      <button id="searchButton" class="btn btn-nord" value="Search" aria-label="Search">
+      <button id="searchButton" class="btn btn-primary" value="Search" aria-label="Search">
         <i class="bi bi-search"></i>
       </button>
     </div>

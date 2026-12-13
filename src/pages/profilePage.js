@@ -84,8 +84,8 @@ export async function profilePage() {
               </p>
             </div>
             <div class="d-flex gap-2 flex-shrink-0">
-              ${isOwnProfile ? `<a href="#/edit-profile/${data.name}" class="btn btn-nord">Edit Profile</a>` : ''}
-              ${isOwnProfile ? `<a href="#/create-listing" class="btn btn-nord">Create Listing</a>` : ''}
+              ${isOwnProfile ? `<a href="#/edit-profile/${data.name}" class="btn btn-secondary">Edit Profile</a>` : ''}
+              ${isOwnProfile ? `<a href="#/create-listing" class="btn btn-accent">Create Listing</a>` : ''}
             </div>
           </div>
         </div>
@@ -95,7 +95,7 @@ export async function profilePage() {
 
     const createListingBtn = document.addEventListener('click', (e) => {
       if (
-        e.target.matches('.btn-nord') &&
+        e.target.matches('.btn-accent') &&
         e.target.textContent === 'Create Listing'
       ) {
         window.location.hash = '#/create-listing';
@@ -131,9 +131,9 @@ export async function profilePage() {
               </div>
             </div>
           <div class="post-actions d-flex gap-2 mt-auto pt-2">
-            <a href="#/listing/${listing.id}" class="card-link btn btn-nord">View</a>
-            ${isOwnProfile ? `<a href="#/edit-listing/${listing.id}" class="card-link btn btn-nord edit-btn" data-expired="${isAuctionExpired(listing.endsAt)}">Edit</a>` : ''}
-            ${isOwnProfile ? `<a href="#/delete-listing/${listing.id}" class="card-link btn btn-nord delete-btn" data-expired="${isAuctionExpired(listing.endsAt)}">Delete</a>` : ''}
+            <a href="#/listing/${listing.id}" class="card-link btn btn-secondary">View</a>
+            ${isOwnProfile ? `<a href="#/edit-listing/${listing.id}" class="card-link btn btn-secondary edit-btn" data-expired="${isAuctionExpired(listing.endsAt)}">Edit</a>` : ''}
+            ${isOwnProfile ? `<a href="#/delete-listing/${listing.id}" class="card-link btn btn-danger delete-btn" data-expired="${isAuctionExpired(listing.endsAt)}">Delete</a>` : ''}
           </div>
         </div>
       </div>

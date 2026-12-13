@@ -18,8 +18,8 @@ export async function navbar() {
 
   nav.innerHTML = `
   <span class="seperator"></span>
-  <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
-  <div class="container-fluid mx-4">
+  <nav class="navbar navbar-expand-lg bg-body-accent border-bottom">
+  <div class="container">
     <a class="navbar-brand" href="#/home">
     <img 
     class="img-fluid" 

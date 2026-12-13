@@ -19,7 +19,7 @@ export function renderProfileForm({ profile = null } = {}) {
         <label for="bannerPictureUrl" class="form-label">Banner Picture URL</label>
         <input name="bannerPictureUrl" type="url" class="form-control" id="bannerPictureUrl" placeholder="https://example.com/banner.jpg" value="${profile?.banner?.url || ''}">
       </div>
-      <button type="submit" class="btn btn-nord mb-3">Save Changes</button>
+      <button type="submit" class="btn btn-primary mb-3">Save Changes</button>
       <button type="button" class="btn btn-secondary mb-3" onclick="window.location.hash='#/profile'">Cancel</button>
     </form>
   `;

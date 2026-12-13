@@ -9,9 +9,10 @@ export async function homePage() {
   const app = document.getElementById('app');
 
   app.innerHTML = `
-    <div class="container d-flex gap-3 align-items-center mb-4">
-      <div class="dropdown" id="categoryDropdown">
-        <button class="btn btn-outline-secondary" data-bs-toggle="dropdown" data-bs-target="#menu">☰Categories
+    <div class="container d-flex flex-column flex-md-row align-items-md-center gap-3 mb-4">
+      <div class="d-flex gap-3 align-items-center">
+      <div class="dropdown home-filter" id="categoryDropdown">
+        <button class="btn btn-secondary w-100" data-bs-toggle="dropdown" data-bs-target="#menu">☰Categories
           </button>
           <div class="dropdown-menu" tabindex="-1" id="menu">
             <div class="dropdown-header d-flex justify-content-between align-items-center">
@@ -23,26 +24,27 @@ export async function homePage() {
             </div>
           </div>
       </div>
-      <select id="sortOptions" class="btn btn-outline-secondary form-select form-select-sm m-3 w-auto">
-      <label for="newest">Newest</label>
+      <select id="sortOptions" class="btn btn-secondary form-select home-filter">
       <option value="newest">Newest</option>
-      <label for="endingSoon">Ending Soon</label>
       <option value="endingSoon">Ending Soon</option>
     </select>
-      <div id="searchBarContainer" class="flex-grow-1"></div>
-      <button id="sellButton" class="btn btn-nord">SELL</button>
+      </div>
+      <div class="d-flex gap-3 align-items-center flex-grow-1">
+        <div id="searchBarContainer" class="flex-grow-1"></div>
+        <button id="sellButton" class="btn btn-accent">SELL</button>
+      </div>
     </div>
 
     
 
     <section class="container mt-4">
         <h1 class="text-center mb-4">Listings</h1>
-        <div id="listingContainer" class="row"></div>
+        <div id="listingContainer" class="row justify-content-center"></div>
         
         <div class="d-flex justify-content-center align-items-center gap-3 m-4">
-          <button id="prevBtn" class="btn btn-nord btn-sm">Previous</button>
+          <button id="prevBtn" class="btn btn-secondary btn-sm">Previous</button>
           <span id="page-number"></span>
-          <button id="nextBtn" class="btn btn-nord btn-sm">Next</button>
+          <button id="nextBtn" class="btn btn-secondary btn-sm">Next</button>
         </div>
       </section>
     `;

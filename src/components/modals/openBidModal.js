@@ -18,7 +18,7 @@ export function openBidModal(item) {
                 name="bidAmount" 
                 required>
             </div>
-            <button type="submit" class="btn btn-primary">Place Bid</button>
+            <button type="submit" class="btn btn-accent">Place Bid</button>
         </form>
 
         <div id="bidMessage" class="text-danger small mt-2"></div>

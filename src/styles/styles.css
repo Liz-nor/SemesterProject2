@@ -11,28 +11,70 @@ h3 {
 }
 
 .btn-primary {
-  --bs-btn-bg: #1800a2;
-  --bs-btn-border-color: #ffffff;
-  --bs-btn-hover-bg: #2c5d8f;
-  --bs-btn-hover-border-color: #2c5d8f;
+  --bs-btn-color: #ffffff;
+  --bs-btn-bg: #33658a;
+  --bs-btn-border-color: #33658a;
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: #2f4858;
+  --bs-btn-hover-border-color: #2f4858;
+}
+
+.btn-secondary {
+  --bs-btn-color: #33658a;
+  --bs-btn-bg: #ffffff;
+  --bs-btn-border-color: #33658a;
+  --bs-btn-hover-color: #2f4858;
+  --bs-btn-hover-bg: #e3f0f7;
+  --bs-btn-hover-border-color: #2f4858;
+}
+
+.btn-accent {
+  --bs-btn-color: #212529;
+  --bs-btn-bg: #f6ae2d;
+  --bs-btn-border-color: #f6ae2d;
+  --bs-btn-hover-color: #212529;
+  --bs-btn-hover-bg: #f59e0b;
+  --bs-btn-hover-border-color: #f59e0b;
+}
+
+/* Smooth animation for both hover effects.
+   Set in one rule so a card with both classes animates both. */
+.hover-lift,
+.hover-shadow {
+  transition:
+    transform var(--bs-hover-lift-transition-duration, 0.2s) ease,
+    box-shadow 0.2s ease;
+}
+
+/* Card moves up slightly on hover.
+   Override per card with --bs-hover-lift-transform and
+   --bs-hover-lift-transition-duration in an inline style. */
+.hover-lift:hover {
+  transform: var(--bs-hover-lift-transform, translateY(-0.25rem));
+}
+
+/* Card gets a shadow on hover */
+.hover-shadow:hover {
+  box-shadow: var(--bs-box-shadow);
+}
+
+/* Category + sort controls on the home page:
+   split the row in half on phones, natural width from tablet up */
+.home-filter {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  .home-filter {
+    flex: 0 0 auto;
+    width: auto;
+  }
 }
 
 .seperator {
   display: block;
   height: 10px;
-  background-color: #1800a2;
+  background-color: #33658a;
   margin: 0;
-}
-
-.modal-content {
-  border: 3px solid #1800a2 !important;
-}
-.btn-nord {
-  background-color: #1800a2 !important;
-  border: none !important;
-  color: #ffffff !important;
-}
-.btn-nord:hover {
-  background-color: #0024c7 !important;
-  border-color: #0024c7 !important;
 }

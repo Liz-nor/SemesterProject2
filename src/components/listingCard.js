@@ -17,10 +17,10 @@ export function generateListings(listings, container, showAddCard = true) {
     const highestBid = getHighestBid(item.bids);
 
     const card = document.createElement('div');
-    card.className = 'col-10 col-md-6 col-lg-4 mb-4';
+    card.className = 'col-12 col-md-6 col-lg-4 mb-4';
 
     card.innerHTML = `
-        <div class="card h-100 rounded-0 hover-shadow d-flex flex-column">
+        <div class="card h-100 rounded hover-lift hover-shadow d-flex flex-column">
         ${
           item.media?.length
             ? `
@@ -28,13 +28,13 @@ export function generateListings(listings, container, showAddCard = true) {
         src="${item.media?.[0]?.url || 'images/no-image.png'}"
         alt="${item.title}"
         class="card-img-top"
-        style="height: 200px; object-fit: cover;"
+        style="height: 200px;"
         onerror="this.onerror=null; this.src='images/no-image.png'">
         `
             : `
         <div
         class="d-flex align-items-center justify-content-center bg-light text-muted"
-        style="height: 200px;">
+        style="height: 200px; object-fit: cover;">
         <i class="bi bi-image" style="font-size: 3rem; padding-right: 1rem;"></i>
         <span>No image available</span>
         </div>
@@ -48,8 +48,8 @@ export function generateListings(listings, container, showAddCard = true) {
             <p class="mb-1">Bid: ${highestBid ?? '—'}</p>
           </div>
           <div class="d-flex gap-2 pt-2 justify-content-between align-items-center border-top">
-            <button class="btn btn-nord btn-sm view-listing-btn" data-id="${item.id}">View Listing</button>
-            <button id="makeBidButton-${item.id}" class="btn btn-nord btn-sm make-bid-btn">Make a bid</button>
+            <button class="btn btn-secondary btn-sm view-listing-btn" data-id="${item.id}">View Listing</button>
+            <button id="makeBidButton-${item.id}" class="btn btn-accent btn-sm make-bid-btn">Make a bid</button>
           </div>
         </div>
         </div>

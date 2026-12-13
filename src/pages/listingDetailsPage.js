@@ -70,7 +70,7 @@ export async function listingDetailsPage() {
                 </div>
               </div>
               <div class="d-flex gap-2">
-                <button id="placeBidBtn" class="btn btn-nord mt-2" ${isAuctionExpired(listing.endsAt) ? 'disabled' : ''}>
+                <button id="placeBidBtn" class="btn btn-accent mt-2" ${isAuctionExpired(listing.endsAt) ? 'disabled' : ''}>
                   ${isAuctionExpired(listing.endsAt) ? 'Auction Ended' : 'Place Bid'}
                 </button>
                 <button class="btn btn-secondary mt-2" onclick="window.location.hash='${backUrl}'">Back</button>

@@ -41,7 +41,7 @@ export function renderProfileForm({ mode = 'register', profile = {} } = {}) {
     </div>
 
     <div id="registerMessage" class="text-danger small mb-2"></div>
-    <button type="submit" class="btn btn-nord w-100">Register</button>
+    <button type="submit" class="btn btn-secondary w-100">Register</button>
     <p class="mt-3 text-center">Already have an account? <a href="#/home" id="backToLogin">Back to home</a></p>
   </form>
 `;

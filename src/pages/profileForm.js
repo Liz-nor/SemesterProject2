@@ -32,7 +32,7 @@ export function renderProfileForm({ mode = 'register', profile = {} } = {}) {
     <input name="bannerPictureUrl" type="url" class="form-control" id="bannerPictureUrl" placeholder="https://example.com/banner.jpg" value="${profile?.banner?.url || ''}">
   </div>
 
-<button type="submit" class="btn btn-nord my-3">${mode === 'edit' ? 'Save Changes' : 'Register'}</button>
+<button type="submit" class="btn ${mode === 'edit' ? 'btn-primary' : 'btn-secondary'} my-3">${mode === 'edit' ? 'Save Changes' : 'Register'}</button>
 
 <div id="registerMessage" class="text-danger small mt-2"></div>
 </form>
