@@ -46,9 +46,12 @@ Used for:
 ## Typography
 
 Font family
+```html
 Playfair Display, serif for H1, H2 and H3
+```
+```html
 Vend Sans, sans-serif for \*
-
+```
 ---
 
 ## Buttons
