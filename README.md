@@ -19,7 +19,7 @@ Welcome to the world of easily acquiring products in a bidding war and making yo
 
 ## Screenshot
 
-![Front page of NordBid](public/images/screenshot.png)
+![Front page of NordBid](./public/images/NordBid.png)
 
 ## Features
 
@@ -39,16 +39,16 @@ Registration uses a `@stud.noroff.no` email address.
 
 ## Tech Stack
 
-| Tool                                                   | Used for                                                                                     |
-| ------------------------------------------------------ | -------------------------------------------------------------------------------------------- |
-| HTML                                                   | Structure of the page. Most of the markup is created by the JavaScript components            |
-| CSS                                                    | Custom styling on top of Bootstrap, such as colours, fonts and layout tweaks                 |
-| JavaScript                                             | All the logic: rendering pages, handling forms, search, bidding and talking to the API       |
-| [Bootstrap](https://getbootstrap.com/)                 | Responsive grid, navbar, cards, forms, buttons and modals                                    |
-| [Bootstrap Icons](https://icons.getbootstrap.com/)     | Icons used throughout the site, for example in the navbar and footer                         |
-| [Vite](https://vite.dev/)                              | Development server with hot reload, and bundling the project for production                  |
-| [Noroff API v2](https://docs.noroff.dev/)              | Backend for users, profiles, listings, bids and credits                                      |
-| [gh-pages](https://www.npmjs.com/package/gh-pages)     | Publishing the built site to GitHub Pages                                                    |
+| Tool                                               | Used for                                                                               |
+| -------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| HTML                                               | Structure of the page. Most of the markup is created by the JavaScript components      |
+| CSS                                                | Custom styling on top of Bootstrap, such as colours, fonts and layout tweaks           |
+| JavaScript                                         | All the logic: rendering pages, handling forms, search, bidding and talking to the API |
+| [Bootstrap](https://getbootstrap.com/)             | Responsive grid, navbar, cards, forms, buttons and modals                              |
+| [Bootstrap Icons](https://icons.getbootstrap.com/) | Icons used throughout the site, for example in the navbar and footer                   |
+| [Vite](https://vite.dev/)                          | Development server with hot reload, and bundling the project for production            |
+| [Noroff API v2](https://docs.noroff.dev/)          | Backend for users, profiles, listings, bids and credits                                |
+| [gh-pages](https://www.npmjs.com/package/gh-pages) | Publishing the built site to GitHub Pages                                              |
 
 ## 📦 Getting started
 
@@ -84,11 +84,11 @@ Follow these steps to get a copy of the project running locally:
 
 ### Other scripts
 
-| Command           | Description                                                     |
-| ----------------- | --------------------------------------------------------------- |
-| `npm run build`   | Builds the project into `dist/`                                 |
-| `npm run preview` | Previews the production build locally                           |
-| `npm run deploy`  | Deploys `dist/` to GitHub Pages (run `npm run build` first)     |
+| Command           | Description                                                 |
+| ----------------- | ----------------------------------------------------------- |
+| `npm run build`   | Builds the project into `dist/`                             |
+| `npm run preview` | Previews the production build locally                       |
+| `npm run deploy`  | Deploys `dist/` to GitHub Pages (run `npm run build` first) |
 
 ---
 
@@ -96,15 +96,11 @@ Follow these steps to get a copy of the project running locally:
 
 The style guide is in [src/styles/layout/styleguide.md](src/styles/layout/styleguide.md).
 
-## License
-
-MIT License
-
 ---
 
 ## Contact
 
-Lise Ervik – [LinkedIn](https://www.linkedin.com/in/lise-ervik-9b688b237/) – [Portfolio](https://liz-nor.github.io/Portfolio1/)
+Lise Ervik – [LinkedIn](https://www.linkedin.com/in/lise-ervik-9b688b237/) – [Portfolio](https://liz-nor.github.io/Portfolio/)
 
 ## Acknowledgements
 
