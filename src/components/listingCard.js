@@ -28,7 +28,7 @@ export function generateListings(listings, container, showAddCard = true) {
         src="${item.media?.[0]?.url || 'images/no-image.png'}"
         alt="${item.title}"
         class="card-img-top"
-        style="height: 200px;"
+        style="height: 200px ; object-fit: cover;"
         onerror="this.onerror=null; this.src='images/no-image.png'">
         `
             : `
