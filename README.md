@@ -1,6 +1,5 @@
 # NordBid
 
----
 
 NordBid is an auction site where you can register, log in and create your own listings. New users automatically receive 1000 credits to start bidding on other users' listings. You can also browse other sellers' listings on their profiles.
 
