@@ -5,9 +5,6 @@ NordBid is an auction site where you can register, log in and create your own li
 
 Welcome to the world of easily acquiring products in a bidding war and making your own listings. At NordBid we want our sellers and buyers to easily roam around and find the things they want, and also be able to quickly put out listings of their own.
 
-- **Live site:** https://liz-nor.github.io/SemesterProject2/
-- **Repository:** https://github.com/Liz-nor/SemesterProject2
-
 ## Screenshot
 
 ![Front page of NordBid](./public/images/NordBid.png)
