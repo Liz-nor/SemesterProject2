@@ -1,21 +1,9 @@
 # NordBid
 
----
-
-![HTML](https://img.shields.io/badge/HTML-orange)
-![CSS](https://img.shields.io/badge/CSS-purple)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-blueviolet)
-![Vite](https://img.shields.io/badge/Vite-646CFF)
-
----
 
 NordBid is an auction site where you can register, log in and create your own listings. New users automatically receive 1000 credits to start bidding on other users' listings. You can also browse other sellers' listings on their profiles.
 
 Welcome to the world of easily acquiring products in a bidding war and making your own listings. At NordBid we want our sellers and buyers to easily roam around and find the things they want, and also be able to quickly put out listings of their own.
-
-- **Live site:** https://liz-nor.github.io/SemesterProject2/
-- **Repository:** https://github.com/Liz-nor/SemesterProject2
 
 ## Screenshot
 
